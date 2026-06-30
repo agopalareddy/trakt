@@ -1,0 +1,24 @@
+# Internal context — do NOT commit
+AGENTS.md
+
+# Personal data — do NOT commit
+
+# Google Takeout exports (raw, before conversion)
+Default list.csv
+Default list*.csv
+Watchlist.json
+
+# Personal trakt.tv backups and runtime state
+trakt-bulkops/trakt_credentials.json
+trakt-bulkops/trakt_token.json
+trakt-bulkops/movies.json
+trakt-bulkops/episodes.json
+trakt-bulkops/history_*.csv
+trakt-bulkops/_remove_*.json
+trakt-bulkops/_remove_result.json
+
+# Python
+__pycache__/
+*.pyc
+.omo/
+.ruff_cache/

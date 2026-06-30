@@ -1,0 +1,19 @@
+[
+  {
+    "imdb_id": "tt0111161",
+    "type": "movie",
+    "watchlisted_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "imdb_id": "tt0903747",
+    "type": "show",
+    "watchlisted_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "imdb_id": "tt15239678",
+    "type": "movie",
+    "watchlisted_at": "2024-01-15T10:00:00Z",
+    "rating": 9,
+    "rated_at": "2024-01-15T10:00:00Z"
+  }
+]

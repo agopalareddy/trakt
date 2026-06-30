@@ -1,0 +1,5 @@
+trakt_credentials.json
+episodes.json
+movies.json
+__pycache__/
+*.pyc
